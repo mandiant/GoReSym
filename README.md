@@ -1,3 +1,6 @@
+# Archived
+This repository is archived. No further public development will occur. Please fork if you wish to continue with improvements.
+
 # GoReSym
 ![GoReSym Logo](./goresym_scaled.png)
 
